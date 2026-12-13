@@ -1,0 +1,10 @@
+{
+  "frames": 36,
+  "rows": 1,
+  "framePattern": "/assets/hero360/frame_{frame}.svg",
+  "digits": 3,
+  "format": "svg",
+  "staticFallback": "/assets/hero360/frame_000.svg",
+  "staticAlt": "Anillo de muestra en oro con una piedra central verde",
+  "description": "Anillo de muestra; reemplazable por la secuencia de fotografías de una joya real."
+}

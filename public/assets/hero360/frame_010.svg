@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title">
+  <title id="title">Placeholder de anillo, cuadro 010</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f1d785"/><stop offset=".42" stop-color="#b88a25"/><stop offset=".7" stop-color="#e5c361"/><stop offset="1" stop-color="#8c6416"/></linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e3f4e8"/><stop offset=".5" stop-color="#14723b"/><stop offset="1" stop-color="#03452a"/></linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.8"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="800" height="800" fill="#ffffff"/>
+  <ellipse cx="400" cy="560" rx="190" ry="28" fill="#1e1e1e" opacity=".09" filter="url(#shadow)"/>
+  <g transform="rotate(6 400 430)">
+    <ellipse cx="400" cy="480" rx="104.84996514735285" ry="33.257426309670095" fill="none" stroke="#705018" stroke-width="48" opacity=".26"/>
+    <ellipse cx="400" cy="465" rx="104.84996514735285" ry="33.257426309670095" fill="none" stroke="url(#gold)" stroke-width="39"/>
+    <ellipse cx="400" cy="463" rx="84.84996514735285" ry="19.257426309670095" fill="none" stroke="#f2db91" stroke-width="5" opacity=".8"/>
+    <path d="M386 358 Q422 384 458 358" fill="none" stroke="url(#gold)" stroke-width="13" stroke-linecap="round"/>
+    <path d="M395 342 L404 308 L440 308 L449 342 Z" fill="url(#stone)" stroke="url(#gold)" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M404 308 L422 341 L440 308" fill="none" stroke="#d8efdc" stroke-width="3" opacity=".75"/>
+    <path d="M382 322 L392 311 M462 322 L452 311" stroke="url(#gold)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

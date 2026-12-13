@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title desc">
+  <title id="title">Imagen de joya de muestra</title>
+  <desc id="desc">Ilustración neutral de un anillo para usar mientras se cargan fotografías de producto.</desc>
+  <rect width="800" height="800" fill="#f7f7f5"/>
+  <ellipse cx="400" cy="462" rx="190" ry="62" fill="none" stroke="#c9a227" stroke-width="28" transform="rotate(-18 400 462)"/>
+  <path d="M400 245 452 318 400 359 348 318z" fill="#dce9df" stroke="#c9a227" stroke-width="12"/>
+  <path d="m348 318 52 41 52-41" fill="none" stroke="#c9a227" stroke-width="8"/>
+</svg>

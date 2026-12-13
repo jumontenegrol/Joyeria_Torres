@@ -1,0 +1,7 @@
+.not-found-page { min-height: 62vh; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; }
+.not-found-page .eyebrow { margin: 32px 0 6px; }
+.not-found-page h1 { margin: 0 0 16px; font-size: clamp(48px, 8vw, 82px); }
+.not-found-page h1 em { color: var(--color-emerald); }
+.not-found-page > p:not(.eyebrow) { max-width: 440px; color: var(--color-muted); font-size: 13px; line-height: 1.8; }
+.not-found-catalog-link { margin-top: 20px; color: var(--color-emerald); font-size: 10px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
+@media (max-width: 480px) { .not-found-page { width: min(100% - 32px, 1120px); } }
