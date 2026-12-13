@@ -7,7 +7,6 @@ const navItems = [
   { to: '/', label: 'Inicio', end: true },
   { to: '/catalogo', label: 'Catálogo' },
   { to: '/contacto', label: 'Contacto' },
-  { to: '/admin/login', label: 'Admin', temporary: true },
 ];
 
 export default function Layout() {
@@ -21,7 +20,7 @@ export default function Layout() {
           <span className="brand-name">{brand.name}</span>
         </Link>
         <nav aria-label="Navegación principal" className="main-nav">
-          {navItems.map(({ to, label, end, temporary }) => <NavLink key={to} to={to} end={end} className={temporary ? 'temporary-admin-link' : undefined}>{label}</NavLink>)}
+          {navItems.map(({ to, label, end }) => <NavLink key={to} to={to} end={end}>{label}</NavLink>)}
         </nav>
       </header>
       <main><Outlet /></main>

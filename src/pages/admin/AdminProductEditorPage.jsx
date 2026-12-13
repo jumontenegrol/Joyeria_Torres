@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import AdminImageManager from '../../components/AdminImageManager.jsx';
+import BackButton from '../../components/BackButton.jsx';
 import MaterialComposition from '../../components/MaterialComposition.jsx';
 import { formatPrice } from '../../lib/format.js';
 import { getAdminProduct, saveProduct } from '../../services/adminCatalog.js';
@@ -103,11 +104,11 @@ export default function AdminProductEditorPage() {
   }
 
   if (loading) return <div className="admin-page-content"><p>Cargando producto…</p></div>;
-  if (!isNew && !form.name) return <div className="admin-page-content"><p className="admin-alert admin-alert-error" role="alert">{error || 'No pudimos abrir este producto.'}</p><Link className="admin-button admin-button-secondary" to="/admin/productos">Volver a productos</Link></div>;
+  if (!isNew && !form.name) return <div className="admin-page-content"><p className="admin-alert admin-alert-error" role="alert">{error || 'No pudimos abrir este producto.'}</p><BackButton to="/admin/productos" /></div>;
 
   return (
     <div className="admin-page-content admin-editor-page">
-      <div className="admin-page-heading"><div><p className="eyebrow">{isNew ? 'Nueva pieza' : 'Editar catálogo'}</p><h1>{form.name || (isNew ? 'Nuevo producto' : 'Editar producto')}</h1><p>Completa la ficha, las fotos y la composición.</p></div><Link className="admin-button admin-button-secondary" to="/admin/productos">← Volver a productos</Link></div>
+      <div className="admin-page-heading"><div><p className="eyebrow">{isNew ? 'Nueva pieza' : 'Editar catálogo'}</p><h1>{form.name || (isNew ? 'Nuevo producto' : 'Editar producto')}</h1><p>Completa la ficha, las fotos y la composición.</p></div><BackButton to="/admin/productos" /></div>
       {error && <p className="admin-alert admin-alert-error" role="alert">{error}</p>}{notice && <p className="admin-alert admin-alert-success" role="status">{notice}</p>}
 
       <form className="admin-product-form" onSubmit={handleSave}>
