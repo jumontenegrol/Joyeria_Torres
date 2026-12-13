@@ -49,3 +49,6 @@ h2 { font-size: 24px; }
 .button-row { display: flex; gap: 12px; flex-wrap: wrap; }
 @media (max-width: 700px) { .site-header { min-height: 74px; align-items: flex-start; flex-direction: column; gap: 14px; } .main-nav { width: 100%; justify-content: space-between; gap: 12px; font-size: 10px; } .brand-name { font-size: 19px; } .site-footer { grid-template-columns: 1fr 1fr; gap: 24px; } .contact-grid { grid-template-columns: 1fr; gap: 20px; } }
 @media (max-width: 420px) { .site-footer { grid-template-columns: 1fr; } .copyright { grid-column: 1; } .whatsapp-float { right: 14px; bottom: 14px; } }
+.temporary-admin-link { padding: 7px 12px; border: 1px solid var(--color-gold); color: var(--color-emerald); }
+.temporary-admin-link:hover { background: var(--color-emerald); color: white; }
+@media (max-width: 700px) { .temporary-admin-link { padding: 5px 7px; } }
