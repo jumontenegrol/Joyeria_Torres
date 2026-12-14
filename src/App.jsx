@@ -1,14 +1,15 @@
-import { useCallback } from 'react';
+import { lazy, Suspense, useCallback } from 'react';
 import { Navigate, Route, Routes, useLocation, useNavigate } from 'react-router-dom';
 import Layout from './components/Layout.jsx';
-import CatalogPage from './pages/CatalogPage.jsx';
-import ContactPage from './pages/ContactPage.jsx';
 import HomePage from './pages/HomePage.jsx';
-import ProductPage from './pages/ProductPage.jsx';
-import AdminPage from './pages/AdminPage.jsx';
-import StylesPage from './pages/StylesPage.jsx';
-import Hero360DemoPage from './pages/dev/Hero360DemoPage.jsx';
-import NotFoundPage from './pages/NotFoundPage.jsx';
+
+const CatalogPage = lazy(() => import('./pages/CatalogPage.jsx'));
+const ContactPage = lazy(() => import('./pages/ContactPage.jsx'));
+const ProductPage = lazy(() => import('./pages/ProductPage.jsx'));
+const AdminPage = lazy(() => import('./pages/AdminPage.jsx'));
+const StylesPage = lazy(() => import('./pages/StylesPage.jsx'));
+const Hero360DemoPage = lazy(() => import('./pages/dev/Hero360DemoPage.jsx'));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage.jsx'));
 
 function SiteRoutes() {
   const location = useLocation();
@@ -17,7 +18,7 @@ function SiteRoutes() {
   const closeProductModal = useCallback(() => navigate(-1), [navigate]);
 
   return (
-    <>
+    <Suspense fallback={<div className="page-section route-loading" role="status">Cargando página…</div>}>
       <Routes location={backgroundLocation || location}>
         <Route path="/dev/estilos" element={import.meta.env.DEV ? <StylesPage /> : <Navigate to="/" replace />} />
         <Route path="/dev/hero360" element={import.meta.env.DEV ? <Hero360DemoPage /> : <Navigate to="/" replace />} />
@@ -35,7 +36,7 @@ function SiteRoutes() {
           <Route path="/producto/:slug" element={<ProductPage isModal onClose={closeProductModal} />} />
         </Routes>
       )}
-    </>
+    </Suspense>
   );
 }
 

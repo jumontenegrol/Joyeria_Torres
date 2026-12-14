@@ -41,7 +41,7 @@ export const siteConfig = {
       surface: '#F7F7F5',
       emerald: '#046307',
       emeraldDark: '#033F2A',
-      gold: '#C9A227',
+      gold: '#896900',
       goldLight: '#E6C76A',
       text: '#1E1E1E',
       muted: '#6B6B6B',

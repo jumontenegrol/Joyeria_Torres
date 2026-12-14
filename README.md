@@ -77,4 +77,4 @@ Puedes regenerar las ilustraciones de muestra con `node scripts/generate-hero-pl
 
 ## SEO y publicación
 
-La Home y Contacto, el Catálogo, Producto y la página 404 actualizan sus títulos y descripciones. `public/sitemap.xml` y `public/robots.txt` incluyen `example.com` como dominio de muestra: reemplázalo por el dominio definitivo antes de publicar. El JSON-LD de tienda y producto se genera en el sitio. Los metadatos de producto se insertan en el navegador; para que WhatsApp genere una vista previa con la foto y el título antes de ejecutar JavaScript, se necesitará prerenderizado o una función de servidor.
+La Home y Contacto, el Catálogo, Producto y la página 404 actualizan sus títulos y descripciones. `public/sitemap.xml` y `public/robots.txt` apuntan al dominio desplegado en Netlify. El sitemap incluye las rutas estáticas principales; las fichas de producto son dinámicas y no se enumeran aún. El JSON-LD de tienda y producto se genera en el sitio. Los metadatos de producto se insertan en el navegador; para que WhatsApp genere una vista previa con la foto y el título antes de ejecutar JavaScript, se necesitará prerenderizado o una función de servidor.
