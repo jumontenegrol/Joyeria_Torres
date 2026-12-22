@@ -51,7 +51,7 @@ export default function AdminLoginPage() {
     <main className="admin-login-page">
       <section className="admin-login-card">
         <BackButton to="/" />
-        <Link className="admin-login-brand" to="/">Joyería Torres</Link>
+        <Link className="admin-login-brand" to="/">Joyería ELIOR</Link>
         <p className="eyebrow">Panel de administración</p>
         <h1>{mode === 'reset' ? 'Recuperar acceso' : mode === 'password' ? 'Crear contraseña nueva' : 'Bienvenido'}</h1>
         <p className="admin-login-intro">{mode === 'login' ? 'Ingresa con tu cuenta autorizada para gestionar el catálogo.' : mode === 'reset' ? 'Te enviaremos un enlace a tu correo para cambiar la contraseña.' : 'Elige una nueva contraseña para tu cuenta de administración.'}</p>
