@@ -4,24 +4,23 @@
  */
 export const siteConfig = {
   brand: {
-    name: 'Joyería Torres',
-    shortName: 'Torres',
+    name: 'JOYERÍA ELIOR',
+    shortName: 'Elior',
     tagline: 'Joyas en oro, plata y esmeralda',
     logo: '/assets/img/logo.png',
-    logoAlt: 'Logo Joyería Torres',
+    logoAlt: 'Logo Joyería ELIOR',
   },
   contact: {
-    whatsapp: '573000000000',
+    whatsapp: '573219539956',
     whatsappDefaultMessage: 'Hola, estoy interesado en {producto} ({referencia}). ¿Me pueden dar más información?',
-    phone: '+57 300 000 0000',
-    email: 'contacto@ejemplo.com',
+    phone: '+57 321 953 9956',
+    email: 'jonathandurleytorresgomez@gmail.com',
   },
   store: {
-    address: 'Calle 00 # 00-00, Ciudad',
-    city: 'Bogotá',
+    address: 'Carrera 1E #6-06, Municipio',
+    city: 'Villapinzón',
     country: 'Colombia',
-    hours: [{ days: 'Lunes a sábado', time: '9:00 a.m. – 7:00 p.m.' }],
-    mapsUrl: 'https://maps.google.com/?q=Bogot%C3%A1,Colombia',
+    mapsUrl: 'https://maps.app.goo.gl/NNkoFFfdUhGtx86H9',
     mapsEmbedUrl: '',
   },
   social: { instagram: '', facebook: '', tiktok: '' },
@@ -50,7 +49,7 @@ export const siteConfig = {
   },
   currency: { code: 'COP', locale: 'es-CO' },
   seo: {
-    title: 'Joyería Torres | Catálogo',
-    description: 'Joyas en oro, plata y esmeralda. Descubre el catálogo de Joyería Torres.',
+    title: 'Joyería ELIOR | Catálogo',
+    description: 'Joyas en oro, plata y esmeralda. Descubre el catálogo de JOYERÍA ELIOR.',
   },
 };
