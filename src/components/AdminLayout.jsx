@@ -24,7 +24,7 @@ export default function AdminLayout() {
     <div className="admin-shell">
       <header className="admin-topbar">
         <BackButton className="admin-back-button" to={location.pathname === '/admin/productos' ? '/' : '/admin/productos'} />
-        <a className="admin-brand" href="/">Joyería Torres <span>ADMIN</span></a>
+        <a className="admin-brand" href="/">Joyería ELIOR <span>ADMIN</span></a>
         <div className="admin-top-actions"><a href="/" className="admin-view-site">Ver sitio ↗</a><button className="admin-signout" type="button" onClick={handleSignOut} disabled={signingOut}>{signingOut ? 'Saliendo…' : 'Cerrar sesión'}</button></div>
       </header>
       <div className="admin-workspace">
