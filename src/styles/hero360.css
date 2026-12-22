@@ -1,29 +1,30 @@
-.hero360-section { position: relative; background: var(--color-bg); color: var(--color-text); }
-.hero360-sticky { position: sticky; top: 0; min-height: min(100vh, 900px); display: grid; grid-template-columns: minmax(270px, .8fr) minmax(0, 1.2fr); align-items: center; gap: 3vw; overflow: hidden; padding: clamp(28px, 6vw, 88px); }
+.hero360-section { position: relative; background: var(--color-emerald-dark); color: var(--color-bg); }
+.hero360-sticky { position: sticky; top: 0; min-height: min(100vh, 900px); display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: center; gap: 3vw; overflow: hidden; isolation: isolate; padding: clamp(28px, 6vw, 88px); }
+.hero360-sticky::before { position: absolute; z-index: -1; inset: -20px; content: ''; background: linear-gradient(110deg, rgb(3 63 42 / 78%), rgb(3 63 42 / 42%) 55%, rgb(3 63 42 / 74%)), url('/assets/img/marca.jpeg') center 52% / cover no-repeat; filter: blur(12px) brightness(.72); transform: scale(1.05); }
 .hero360-back-button { position: absolute; z-index: 3; top: 18px; left: clamp(18px, 4vw, 58px); }
-.hero360-copy { position: relative; z-index: 2; opacity: var(--hero-text-opacity, 1); transform: translateY(var(--hero-text-offset, 0px)); transition: opacity 150ms linear, transform 150ms linear; }
-.hero360-copy .eyebrow { margin: 0 0 18px; }
-.hero360-copy h1 { margin: 0 0 30px; font-size: calc((clamp(46px, 7vw, 92px)) * var(--type-scale, 1.4)); }
-.hero360-copy h1 em { color: var(--color-emerald); font-style: italic; }
+.hero360-copy { position: relative; z-index: 2; color: var(--color-bg); opacity: var(--hero-text-opacity, 1); transform: translateY(var(--hero-text-offset, 0px)); transition: opacity 150ms linear, transform 150ms linear; }
+.hero360-copy .eyebrow { margin: 0 0 18px; color: var(--color-gold-light); }
+.hero360-copy h1 { margin: 0 0 30px; font-size: calc((clamp(38px, 4.2vw, 56px)) * var(--type-scale, 1.4)); }
+.hero360-copy h1 em { color: var(--color-gold-light); font-style: italic; }
 .hero360-cta { justify-content: space-between; gap: 32px; }
 .hero360-cta span { font-size: calc((16px) * var(--type-scale, 1.4)); }
 .hero360-visual { position: relative; min-width: 0; width: 100%; }
-.hero360-canvas-wrap { position: relative; width: min(100%, 760px); aspect-ratio: 1; margin-inline: auto; background: var(--color-bg); }
+.hero360-canvas-wrap { position: relative; width: min(100%, 760px); aspect-ratio: 1; margin-inline: auto; background: transparent; }
 .hero360-canvas { display: block; width: 100%; height: 100%; outline: none; cursor: grab; touch-action: none; }
 .hero360-canvas.has-scroll-scrub { touch-action: pan-y; }
 .hero360-canvas.is-dragging { cursor: grabbing; }
 .hero360-canvas:focus-visible { outline: 2px solid var(--color-gold); outline-offset: -4px; }
 .hero360-static-image { display: block; width: min(100%, 760px); aspect-ratio: 1; margin-inline: auto; object-fit: contain; }
 .hero360-static-image.is-loading { opacity: .22; }
-.hero360-loading { position: absolute; left: 50%; bottom: clamp(20px, 5vw, 42px); width: min(300px, 68%); transform: translateX(-50%); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px 12px; color: var(--color-muted); font-size: calc((9px) * var(--type-scale, 1.4)); letter-spacing: .1em; text-transform: uppercase; }
+.hero360-loading { position: absolute; left: 50%; bottom: clamp(20px, 5vw, 42px); width: min(300px, 68%); transform: translateX(-50%); display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px 12px; color: var(--color-bg); font-size: calc((9px) * var(--type-scale, 1.4)); letter-spacing: .1em; text-transform: uppercase; }
 .hero360-progress { grid-column: 1 / -1; width: 100%; height: 2px; overflow: hidden; background: var(--color-surface); }
 .hero360-progress i { display: block; height: 100%; background: var(--color-gold); transition: width 180ms ease; }
 .hero360-loading small { font-size: calc((9px) * var(--type-scale, 1.4)); }
-.hero360-instruction { margin: 2px 0 0; color: var(--color-muted); font-size: calc((9px) * var(--type-scale, 1.4)); letter-spacing: .12em; text-align: center; text-transform: uppercase; }
+.hero360-instruction { margin: 2px 0 0; color: var(--color-bg); font-size: calc((9px) * var(--type-scale, 1.4)); letter-spacing: .12em; text-align: center; text-transform: uppercase; }
 .hero360-instruction span { margin-left: 7px; color: var(--color-gold); font-size: calc((14px) * var(--type-scale, 1.4)); }
-.hero360-scroll-hint { position: absolute; right: clamp(10px, 2vw, 24px); bottom: 15%; display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--color-muted); font-size: calc((8px) * var(--type-scale, 1.4)); letter-spacing: .18em; text-transform: uppercase; writing-mode: vertical-rl; }
+.hero360-scroll-hint { position: absolute; right: clamp(10px, 2vw, 24px); bottom: 15%; display: flex; flex-direction: column; align-items: center; gap: 10px; color: var(--color-bg); font-size: calc((8px) * var(--type-scale, 1.4)); letter-spacing: .18em; text-transform: uppercase; writing-mode: vertical-rl; }
 .hero360-scroll-hint i { width: 1px; height: 45px; transform-origin: top; background: var(--color-gold); }
-.hero360-fallback-note { margin: 8px 0 0; color: var(--color-muted); font-size: calc((9px) * var(--type-scale, 1.4)); text-align: center; }
+.hero360-fallback-note { margin: 8px 0 0; color: var(--color-bg); font-size: calc((9px) * var(--type-scale, 1.4)); text-align: center; }
 @media (max-width: 760px) {
   .hero360-sticky { min-height: 100svh; grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); gap: 4px; padding: 28px 22px 24px; }
   .hero360-back-button { top: 14px; left: 18px; }

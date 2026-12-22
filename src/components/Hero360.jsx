@@ -284,7 +284,7 @@ export default function Hero360({ scrollScrub = false }) {
 
   const totalFrames = manifest ? manifest.frames * manifest.rows : total;
   const progress = total ? Math.round((loaded / total) * 100) : 0;
-  const textOpacity = scrollScrub ? clamp(.55 + scrollProgress * .45, 0, 1) : 1;
+  const textOpacity = scrollScrub ? clamp(.75 + scrollProgress * .25, 0, 1) : 1;
   const fallback = manifest?.staticFallback || '/assets/hero360/frame_000.svg';
 
   return (
@@ -293,7 +293,7 @@ export default function Hero360({ scrollScrub = false }) {
         <BackButton className="hero360-back-button" to="/" />
         <div className="hero360-copy">
           <p className="eyebrow">{siteConfig.brand.tagline}</p>
-          <h1>{siteConfig.brand.name}<br /><em>hecha para durar.</em></h1>
+          <h1>{siteConfig.brand.name}<br /><em>{siteConfig.brand.slogan}</em></h1>
           <Link className="button button-primary hero360-cta" to="/catalogo">Ver colección <span aria-hidden="true">↗</span></Link>
         </div>
         <div className="hero360-visual">

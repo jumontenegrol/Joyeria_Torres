@@ -16,7 +16,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--color-gold); ou
 main { flex: 1; }
 .site-header { min-height: 88px; padding: 16px clamp(20px, 6vw, 88px); display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--color-surface); }
 .brand-lockup { display: flex; gap: 12px; align-items: center; }
-.brand-logo { width: 42px; height: 42px; object-fit: contain; }
+.brand-logo { width: 60px; height: 60px; object-fit: contain; }
 .brand-name { font: 500 calc(21px * var(--type-scale, 1.4)) var(--font-heading), Georgia, serif; letter-spacing: .04em; }
 .main-nav { display: flex; gap: clamp(18px, 4vw, 48px); color: var(--color-muted); font-size: calc((12px) * var(--type-scale, 1.4)); letter-spacing: .13em; text-transform: uppercase; }
 .main-nav a.active { color: var(--color-emerald); }
@@ -35,7 +35,7 @@ h2 { font-size: calc((24px) * var(--type-scale, 1.4)); }
 .site-footer { padding: 56px clamp(24px, 6vw, 88px) 24px; background: var(--color-emerald-dark); color: white; display: grid; grid-template-columns: 1.4fr 1fr 1fr .7fr; gap: 32px; font-size: calc((12px) * var(--type-scale, 1.4)); line-height: 1.7; }
 .site-footer h2 { margin: 0 0 12px; color: var(--color-gold-light); font: 600 calc(10px * var(--type-scale, 1.4)) var(--font-body), sans-serif; letter-spacing: .15em; text-transform: uppercase; }
 .site-footer p { margin: 4px 0; color: rgb(255 255 255 / 78%); }
-.site-footer a { display: block; width: fit-content; margin: 4px 0; }
+.site-footer a { display: block; width: fit-content; max-width: 100%; margin: 4px 0; overflow-wrap: anywhere; }
 .footer-brand > a { font: 500 calc(24px * var(--type-scale, 1.4)) var(--font-heading), Georgia, serif; }
 .copyright { grid-column: 1 / -1; border-top: 1px solid rgb(255 255 255 / 20%); padding-top: 16px; margin-top: 10px !important; }
 .whatsapp-float { position: fixed; z-index: 5; right: 22px; bottom: 22px; border-radius: 999px; padding: 13px 19px; background: var(--color-emerald); color: white; box-shadow: 0 8px 24px rgb(0 0 0 / 18%); display: flex; align-items: center; gap: 9px; font-size: calc((12px) * var(--type-scale, 1.4)); }

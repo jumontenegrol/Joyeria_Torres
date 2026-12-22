@@ -6,6 +6,7 @@ export const siteConfig = {
   brand: {
     name: 'JOYERÍA ELIOR',
     shortName: 'Elior',
+    slogan: 'La luz de un legado',
     tagline: 'Joyas en oro, plata y esmeralda',
     logo: '/assets/img/logo.png',
     logoAlt: 'Logo Joyería ELIOR',
