@@ -64,7 +64,6 @@ export default function HomePage() {
 
       <ScrollReveal as="section" className="home-store">
         <div className="home-store-copy"><p className="eyebrow">Un espacio para encontrarnos</p><h2>Visítanos en<br /><em>{store.city}</em></h2><p>{store.address}<br />{store.city}, {store.country}</p>
-          <div className="home-store-hours">{store.hours.map((hour) => <p key={hour.days}><strong>{hour.days}</strong><span>{hour.time}</span></p>)}</div>
           <div className="home-store-actions"><a className="button button-outline home-map-link" href={store.mapsUrl} target="_blank" rel="noreferrer">Cómo llegar <span aria-hidden="true">↗</span></a><a className="button button-primary" href={buildWhatsAppUrl()} target="_blank" rel="noreferrer">Escríbenos por WhatsApp</a></div>
         </div>
         <div className="home-map"><iframe src={getStoreMapEmbedUrl()} title={`Mapa de ubicación de ${brand.name}`} loading="lazy" referrerPolicy="no-referrer-when-downgrade" allowFullScreen /></div>

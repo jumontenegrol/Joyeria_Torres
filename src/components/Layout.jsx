@@ -27,7 +27,7 @@ export default function Layout() {
       <footer className="site-footer">
         <div className="footer-brand"><Link to="/">{brand.name}</Link><p>{brand.tagline}</p></div>
         <div><h2>Visítanos</h2><p>{store.address}</p><p>{store.city}, {store.country}</p><a href={store.mapsUrl} target="_blank" rel="noreferrer">Cómo llegar</a></div>
-        <div><h2>Atención</h2>{store.hours.map((hour) => <p key={hour.days}>{hour.days}: {hour.time}</p>)}<a href={`tel:${contact.phone}`}>{contact.phone}</a><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
+        <div><h2>Contacto</h2><a href={`tel:${contact.phone}`}>{contact.phone}</a><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
         <div><h2>Síguenos</h2>{Object.entries(social).filter(([, url]) => url).map(([network, url]) => <a key={network} href={url} target="_blank" rel="noreferrer">{network}</a>)}</div>
         <p className="copyright">© {new Date().getFullYear()} {brand.name}</p>
       </footer>

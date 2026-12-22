@@ -16,7 +16,7 @@ npm run dev
 
 ## Configuración de la marca
 
-Edita `src/config/site.config.js` para cambiar el nombre, logo, contacto, dirección, horarios, redes, colores, tipografías y metadatos. El logo se espera en `public/assets/img/logo.png`.
+Edita `src/config/site.config.js` para cambiar el nombre, logo, contacto, dirección, redes, colores, tipografías y metadatos. El logo se espera en `public/assets/img/logo.png`.
 
 La paleta se publica como variables CSS y está disponible en las clases Tailwind `bg-emerald`, `bg-emerald-dark`, `text-gold`, `bg-surface`, `text-ink` y `text-muted`.
 

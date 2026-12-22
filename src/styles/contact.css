@@ -10,9 +10,6 @@
 .contact-detail-card h2 { margin: 0 0 16px; font-size: calc((clamp(28px, 4vw, 38px)) * var(--type-scale, 1.4)); }
 .contact-detail-card > p:not(.eyebrow) { color: var(--color-muted); font-size: calc((12px) * var(--type-scale, 1.4)); line-height: 1.7; }
 .contact-detail-card > p a:hover { color: var(--color-emerald); }
-.contact-hours { margin: 22px 0; }
-.contact-hours p { display: flex; flex-wrap: wrap; gap: 8px 16px; color: var(--color-muted); font-size: calc((10px) * var(--type-scale, 1.4)); }
-.contact-hours strong { min-width: 115px; color: var(--color-text); font-weight: 500; }
 .contact-inline-link { display: inline-flex; gap: 8px; color: var(--color-emerald); font-size: calc((10px) * var(--type-scale, 1.4)); font-weight: 600; letter-spacing: .1em; text-transform: uppercase; }
 .contact-whatsapp { margin-top: 18px; gap: 20px; }
 .contact-map-wrap { margin-top: 52px; }
